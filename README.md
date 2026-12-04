@@ -2,7 +2,7 @@
 
 Under the paper's attraction, connectivity and kernel assumptions, attractive multiband and anisotropic Eliashberg models at zero Coulomb pseudopotential have at most one thermodynamic superconducting state up to a common phase.
 
-**Preprint, sole author, not peer reviewed.** Lean covers only the finite core, not the full theorems.
+**Preprint, sole author, not peer reviewed.** Lean covers the finite core only, not the full theorems.
 
 [Paper (Zenodo)](https://doi.org/10.5281/zenodo.24326099) | [Supplement (Zenodo)](https://doi.org/10.5281/zenodo.24326101)
 
@@ -55,7 +55,7 @@ The Lean files prove the following parts of the argument. Both Lean and Mathlib 
 
 The article gives the full-spin reduction and constructs the physical minimizing orbit. It also supplies the analysis of infinite sums and limits, including existence and compactness, and the angular analysis, including integration, measurable irreducibility and continuum attainment. Interval root validation belongs to the calculations above. Neither main theorem nor the interval certificate is formalized in full.
 
-[GitHub Actions](https://github.com/SuperMatics-Inc/eliashberg-uniqueness/actions) builds Lean with `leanprover/lean-action@v1` and checks for admitted proofs, new axiom declarations and uses of `native_decide`. The calculations run in a separate job and do not require Lean. Both jobs run on pushes and pull requests and can be started manually.
+[GitHub Actions](https://github.com/davrens101/eliashberg-uniqueness/actions) builds Lean with `leanprover/lean-action@v1` and checks for admitted proofs, new axiom declarations and uses of `native_decide`. The calculations run in a separate job and do not require Lean. Both jobs run on pushes and pull requests and can be started manually.
 
 ## Contents and related work
 
@@ -68,7 +68,7 @@ The companion article, [Zenodo preprint 10.5281/zenodo.24326099](https://doi.org
 
 ## AI use
 
-Under the author's direction and review, AI agents generated proofs, certificates, code and Lean files. They also drafted and edited the manuscript. Davis Rens is the sole author; no language model is an author.
+I am the sole author. AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
 
 ## How to cite
 
