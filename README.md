@@ -1,17 +1,23 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/eliashberg-uniqueness; archived copy with full history. Licence unchanged.
+# Global uniqueness in attractive Eliashberg models
 
-Zenodo: <https://doi.org/10.5281/zenodo.24326101>
+Under the paper's attraction, connectivity and kernel assumptions, attractive multiband and anisotropic Eliashberg models at zero Coulomb pseudopotential have at most one thermodynamic superconducting state up to a common phase.
 
-# Supplement to Global uniqueness of the superconducting state in multiband and anisotropic Eliashberg models without Coulomb repulsion
-Research record: [Global uniqueness of the superconducting state in multiband and anisotropic Eliashberg models without Coulomb repulsion](https://supermatics.io/research/eliashberg-uniqueness).
+**Preprint, sole author, not peer reviewed.** Lean covers only the finite core, not the full theorems.
 
-The companion article by Davis Rens (SuperMatics Inc.) proves that the attractive multiband Eliashberg spin functional has a unique thermodynamic minimizing state up to a common phase. It treats equal pairing and mass-renormalization kernels at zero Coulomb pseudopotential. The multiband theorem applies to mirror-symmetric finite frequency windows under density-weighted reciprocity, the stated positive-lag kernel hypotheses, and band connectivity. On the infinite chain it also requires positive-lag summability and the article's admissible weighted configuration space.
+[Paper (Zenodo)](https://doi.org/10.5281/zenodo.24326099) | [Supplement (Zenodo)](https://doi.org/10.5281/zenodo.24326101)
 
-A second theorem treats an anisotropic Fermi surface on a standard non-atomic probability space. It assumes uniformly summable integrated rows, compact angular operators, and measurable irreducibility. In this setting the article also proves weighted convergence of minimizing density sequences.
+## Verify it
 
-In both theorems, the even stability form distinguishes the unique normal minimizer from a single superconducting phase orbit. The strict convexity argument uses squared transverse components after alignment and folding. The conclusions concern thermodynamic minimizers, not arbitrary stationary states, solver convergence, or single crossing in temperature.
+With Python 3.13.18 and the dependencies in `requirements.txt`, from a fresh checkout:
 
-This repository, [SuperMatics-Inc/eliashberg-uniqueness](https://github.com/SuperMatics-Inc/eliashberg-uniqueness), contains the calculations and Lean proofs that accompany the article. Version 1.0.0 is available under Apache-2.0 at [10.5281/zenodo.24326101](https://doi.org/10.5281/zenodo.24326101).
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python scripts/replay.py --out reproduced
+```
+
+The replay checks calculations, not the complete analytic theorems. See [Lean proofs](#lean-proofs) for the formalized components.
 
 ## Three-band example
 
